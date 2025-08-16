@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WKC Membership Application Form 2024</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'wkc-blue': '#1e40af',
+                        'wkc-light': '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 min-h-screen py-8">
+    <div class="max-w-4xl mx-auto bg-white shadow-lg rounded-lg overflow-hidden">
+        <!-- Header -->
+        <div class="bg-wkc-blue text-white p-6 text-center">
+            <div class="flex flex-col items-center space-y-4">
+                <img src="assets/logo.png" alt="Working Kelpie Council Logo" class="h-16 w-auto">
+                <div>
+                    <h1 class="text-2xl font-bold mb-2">THE WORKING KELPIE COUNCIL OF AUST INC.</h1>
+                    <div class="text-sm space-y-1">
+                        <p>PO Box 306, Castle Hill NSW 1765</p>
+                        <p>Ph: 02 9899 9224 | Fax: 02 9894 2140</p>
+                        <p>Email: <a href="mailto:admin@wkc.org.au" class="text-blue-200 hover:text-white">admin@wkc.org.au</a></p>
+                        <p>Homepage: <a href="https://www.wkc.org.au" target="_blank" class="text-blue-200 hover:text-white">www.wkc.org.au</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form Title -->
+        <div class="bg-gray-100 p-4 text-center border-b">
+            <h2 class="text-xl font-semibold text-gray-800">MEMBERSHIP APPLICATION FORM - Jan-Dec 2024</h2>
+        </div>
+
+        <!-- Form Content -->
+        <form id="membershipForm" class="p-6 space-y-8">
+            <!-- Agreement Checkboxes -->
+            <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                <div class="space-y-4">
+                    <label class="flex items-start space-x-3">
+                        <input type="checkbox" name="constitution_agreement" required class="mt-1 h-4 w-4 text-wkc-blue border-gray-300 rounded focus:ring-wkc-blue">
+                        <span class="text-sm text-gray-700">I hereby apply to be admitted as a member of the Working Kelpie Council of Aust. Inc. on the terms set out in the Constitution and agree to be bound by the Statement of Objects and Rules and any amendments made thereto.</span>
+                    </label>
+                    
+                    <label class="flex items-start space-x-3">
+                        <input type="checkbox" name="payment_agreement" required class="mt-1 h-4 w-4 text-wkc-blue border-gray-300 rounded focus:ring-wkc-blue">
+                        <span class="text-sm text-gray-700">I agree to pay the Membership subscription which is due and payable on the first day of January in each year which includes an E-mailed copy of the News Bulletin.</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Personal Information -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Name *</label>
+                    <input type="text" id="name" name="name" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                </div>
+                
+                <div>
+                    <label for="signature" class="block text-sm font-medium text-gray-700 mb-2">Digital Signature *</label>
+                    <input type="text" id="signature" name="signature" required placeholder="Type your full name as signature" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                </div>
+            </div>
+
+            <!-- Address -->
+            <div>
+                <label for="address" class="block text-sm font-medium text-gray-700 mb-2">Address *</label>
+                <textarea id="address" name="address" rows="3" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent"></textarea>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div>
+                    <label for="postcode" class="block text-sm font-medium text-gray-700 mb-2">Postcode *</label>
+                    <input type="text" id="postcode" name="postcode" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                </div>
+                
+                <div>
+                    <label for="telephone" class="block text-sm font-medium text-gray-700 mb-2">Telephone</label>
+                    <input type="tel" id="telephone" name="telephone" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                </div>
+                
+                <div>
+                    <label for="fax" class="block text-sm font-medium text-gray-700 mb-2">Fax</label>
+                    <input type="tel" id="fax" name="fax" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                </div>
+                
+                <div>
+                    <label for="mobile" class="block text-sm font-medium text-gray-700 mb-2">Mobile</label>
+                    <input type="tel" id="mobile" name="mobile" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-2">E-mail Address *</label>
+                    <input type="email" id="email" name="email" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                </div>
+                
+                <div>
+                    <label for="website" class="block text-sm font-medium text-gray-700 mb-2">Website Address</label>
+                    <input type="url" id="website" name="website" placeholder="https://" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                </div>
+            </div>
+
+            <!-- Membership Type -->
+            <div class="bg-green-50 p-6 rounded-lg border border-green-200">
+                <h3 class="text-lg font-semibold text-gray-800 mb-4">MEMBERSHIP - includes the monthly News Bulletins</h3>
+                <p class="text-sm text-gray-600 mb-4">* Membership (tick which applies)</p>
+                
+                <div class="space-y-3">
+                    <label class="flex items-start space-x-3 p-3 border border-gray-200 rounded-lg hover:bg-gray-50 cursor-pointer">
+                        <input type="radio" name="membership_type" value="associate" data-price="55" class="mt-1 h-4 w-4 text-wkc-blue border-gray-300 focus:ring-wkc-blue">
+                        <div>
+                            <span class="font-medium text-gray-800">Associate: $55.00</span>
+                            <span class="text-sm text-gray-600 block">includes an emailed News Bulletin (for posted copy tick 'Yes' below)</span>
+                        </div>
+                    </label>
+                    
+                    <label class="flex items-start space-x-3 p-3 border border-gray-200 rounded-lg hover:bg-gray-50 cursor-pointer">
+                        <input type="radio" name="membership_type" value="junior_rural" data-price="35" class="mt-1 h-4 w-4 text-wkc-blue border-gray-300 focus:ring-wkc-blue">
+                        <div>
+                            <span class="font-medium text-gray-800">Junior/Rural Youth: $35.00</span>
+                            <span class="text-sm text-gray-600 block">includes an emailed News Bulletin (for posted copy tick 'Yes' below)</span>
+                        </div>
+                    </label>
+                    
+                    <label class="flex items-start space-x-3 p-3 border border-gray-200 rounded-lg hover:bg-gray-50 cursor-pointer">
+                        <input type="radio" name="membership_type" value="overseas" data-price="70" class="mt-1 h-4 w-4 text-wkc-blue border-gray-300 focus:ring-wkc-blue">
+                        <div>
+                            <span class="font-medium text-gray-800">Overseas &lt;Airmail&gt;: AUD$70</span>
+                            <span class="text-sm text-gray-600 block">includes an emailed News Bulletin (for posted copy tick 'Yes' below)</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="mt-6 space-y-3">
+                    <p class="text-sm text-gray-600">Unless particularly requested, receipts will not be posted out to members.</p>
+                    
+                    <label class="flex items-center space-x-3">
+                        <input type="checkbox" name="bulletin_post_no_email" class="h-4 w-4 text-wkc-blue border-gray-300 rounded focus:ring-wkc-blue">
+                        <span class="text-sm">News Bulletin delivery by Post: Yes - I do not have an email address – no charge</span>
+                    </label>
+                    
+                    <label class="flex items-center space-x-3">
+                        <input type="checkbox" name="bulletin_post_additional" class="h-4 w-4 text-wkc-blue border-gray-300 rounded focus:ring-wkc-blue">
+                        <span class="text-sm">News Bulletin delivery by Post: Yes - I would like a copy in addition to email – postage $12 per year</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Breeders Section -->
+            <div class="bg-yellow-50 p-6 rounded-lg border border-yellow-200">
+                <h3 class="text-lg font-semibold text-gray-800 mb-4">BREEDERS:</h3>
+                <div class="space-y-3">
+                    <label class="flex items-start space-x-3">
+                        <input type="checkbox" name="breeder_working_strain" class="mt-1 h-4 w-4 text-wkc-blue border-gray-300 rounded focus:ring-wkc-blue">
+                        <span class="text-sm">If you are a breeder of Working strain Kelpies</span>
+                    </label>
+                    
+                    <label class="flex items-start space-x-3">
+                        <input type="checkbox" name="start_registered_stud" class="mt-1 h-4 w-4 text-wkc-blue border-gray-300 rounded focus:ring-wkc-blue">
+                        <span class="text-sm">If you wish to start a Registered Stud</span>
+                    </label>
+                    
+                    <label class="flex items-start space-x-3">
+                        <input type="checkbox" name="breeder_directory_interest" class="mt-1 h-4 w-4 text-wkc-blue border-gray-300 rounded focus:ring-wkc-blue">
+                        <span class="text-sm">If you are interested in the possibility of applying for a Breeder's Directory listing</span>
+                    </label>
+                </div>
+                <p class="text-xs text-gray-600 mt-3 italic">Please tick so that we can forward additional information and forms.</p>
+            </div>
+
+            <!-- Payment Information -->
+            <div class="bg-purple-50 p-6 rounded-lg border border-purple-200">
+                <h3 class="text-lg font-semibold text-gray-800 mb-4">Payment Information</h3>
+                
+                <div class="mb-6">
+                    <div class="text-lg font-semibold text-gray-800 mb-2">Total Amount: $<span id="total_amount">0.00</span></div>
+                </div>
+
+                <!-- Payment Method Selection -->
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-3">Payment Method *</label>
+                    <div class="space-y-3">
+                        <label class="flex items-center space-x-3">
+                            <input type="radio" name="payment_method" value="credit_card" class="h-4 w-4 text-wkc-blue border-gray-300 focus:ring-wkc-blue">
+                            <span class="text-sm">Credit Card</span>
+                        </label>
+                        
+                        <label class="flex items-center space-x-3">
+                            <input type="radio" name="payment_method" value="direct_deposit" class="h-4 w-4 text-wkc-blue border-gray-300 focus:ring-wkc-blue">
+                            <span class="text-sm">Direct Deposit</span>
+                        </label>
+                        
+                        <label class="flex items-center space-x-3">
+                            <input type="radio" name="payment_method" value="cheque_money_order" class="h-4 w-4 text-wkc-blue border-gray-300 focus:ring-wkc-blue">
+                            <span class="text-sm">Cheque / Money Order / Cash</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Credit Card Details -->
+                <div id="credit_card_details" class="hidden space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Credit Card Type *</label>
+                        <div class="flex space-x-6">
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="credit_card_type" value="mastercard" class="h-4 w-4 text-wkc-blue border-gray-300 focus:ring-wkc-blue">
+                                <span class="text-sm">Master Card</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="credit_card_type" value="visa" class="h-4 w-4 text-wkc-blue border-gray-300 focus:ring-wkc-blue">
+                                <span class="text-sm">Visa</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="credit_card_type" value="amex" class="h-4 w-4 text-wkc-blue border-gray-300 focus:ring-wkc-blue">
+                                <span class="text-sm">Amex</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="card_name" class="block text-sm font-medium text-gray-700 mb-2">Name on Card *</label>
+                            <input type="text" id="card_name" name="card_name" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label for="expiry_date" class="block text-sm font-medium text-gray-700 mb-2">Expiry Date *</label>
+                            <input type="text" id="expiry_date" name="expiry_date" placeholder="MM/YY" maxlength="5" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="card_number" class="block text-sm font-medium text-gray-700 mb-2">Card Number *</label>
+                        <input type="text" id="card_number" name="card_number" maxlength="19" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-wkc-blue focus:border-transparent">
+                    </div>
+                </div>
+
+                <!-- Direct Deposit Details -->
+                <div id="direct_deposit_details" class="hidden">
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                        <h4 class="font-semibold text-gray-800 mb-2">Direct Deposit Details:</h4>
+                        <p class="text-sm text-gray-700">BSB: 032 087</p>
+                        <p class="text-sm text-gray-700">Account No: 990591</p>
+                        <p class="text-sm text-gray-700">Account Name: Working Kelpie Council of Aust. Inc.</p>
+                        <p class="text-sm text-gray-700 font-medium mt-2">Important: Include your name as a reference.</p>
+                    </div>
+                </div>
+
+                <!-- Cheque/Money Order Details -->
+                <div id="cheque_details" class="hidden">
+                    <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+                        <h4 class="font-semibold text-gray-800 mb-2">Cheque / Money Order / Cash:</h4>
+                        <p class="text-sm text-gray-700">Please mail your payment along with a printed copy of this form to:</p>
+                        <p class="text-sm text-gray-700 mt-2">
+                            The Working Kelpie Council of Aust Inc.<br>
+                            PO Box 306<br>
+                            Castle Hill NSW 1765
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="flex flex-col items-center space-y-4 pt-6 border-t border-gray-200">
+                <button type="submit" class="bg-wkc-blue hover:bg-blue-800 text-white font-bold py-3 px-8 rounded-lg transition duration-200 shadow-lg hover:shadow-xl">
+                    Submit Membership Application
+                </button>
+                
+                <p class="text-xs text-gray-500 text-center max-w-md">
+                    By submitting this form, you confirm that all information provided is accurate and complete. 
+                    For credit card payments, you will be redirected to a secure payment processor.
+                </p>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        // Calculate total amount based on membership type and postal delivery
+        function calculateTotal() {
+            const membershipType = document.querySelector('input[name="membership_type"]:checked');
+            const postalDelivery = document.querySelector('input[name="bulletin_post_additional"]:checked');
+            
+            let total = 0;
+            if (membershipType) {
+                total = parseInt(membershipType.dataset.price);
+            }
+            if (postalDelivery) {
+                total += 12;
+            }
+            
+            document.getElementById('total_amount').textContent = total.toFixed(2);
+        }
+
+        // Show/hide payment method details
+        function togglePaymentDetails() {
+            const paymentMethod = document.querySelector('input[name="payment_method"]:checked');
+            const creditCardDetails = document.getElementById('credit_card_details');
+            const directDepositDetails = document.getElementById('direct_deposit_details');
+            const chequeDetails = document.getElementById('cheque_details');
+
+            // Hide all details
+            creditCardDetails.classList.add('hidden');
+            directDepositDetails.classList.add('hidden');
+            chequeDetails.classList.add('hidden');
+
+            if (paymentMethod) {
+                switch (paymentMethod.value) {
+                    case 'credit_card':
+                        creditCardDetails.classList.remove('hidden');
+                        break;
+                    case 'direct_deposit':
+                        directDepositDetails.classList.remove('hidden');
+                        break;
+                    case 'cheque_money_order':
+                        chequeDetails.classList.remove('hidden');
+                        break;
+                }
+            }
+        }
+
+        // Format credit card number
+        function formatCardNumber(input) {
+            let value = input.value.replace(/\s/g, '').replace(/\D/g, '');
+            value = value.replace(/(.{4})/g, '$1 ').trim();
+            input.value = value;
+        }
+
+        // Format expiry date
+        function formatExpiryDate(input) {
+            let value = input.value.replace(/\D/g, '');
+            if (value.length >= 2) {
+                value = value.substring(0, 2) + '/' + value.substring(2, 4);
+            }
+            input.value = value;
+        }
+
+        // Event listeners
+        document.addEventListener('DOMContentLoaded', function() {
+            // Membership type change
+            document.querySelectorAll('input[name="membership_type"]').forEach(function(radio) {
+                radio.addEventListener('change', calculateTotal);
+            });
+
+            // Postal delivery change
+            document.querySelector('input[name="bulletin_post_additional"]').addEventListener('change', calculateTotal);
+
+            // Payment method change
+            document.querySelectorAll('input[name="payment_method"]').forEach(function(radio) {
+                radio.addEventListener('change', togglePaymentDetails);
+            });
+
+            // Credit card number formatting
+            const cardNumberInput = document.getElementById('card_number');
+            cardNumberInput.addEventListener('input', function() {
+                formatCardNumber(this);
+            });
+
+            // Expiry date formatting
+            const expiryDateInput = document.getElementById('expiry_date');
+            expiryDateInput.addEventListener('input', function() {
+                formatExpiryDate(this);
+            });
+
+            // Form submission
+            document.getElementById('membershipForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Basic validation
+                const membershipType = document.querySelector('input[name="membership_type"]:checked');
+                const paymentMethod = document.querySelector('input[name="payment_method"]:checked');
+                
+                if (!membershipType) {
+                    alert('Please select a membership type.');
+                    return;
+                }
+                
+                if (!paymentMethod) {
+                    alert('Please select a payment method.');
+                    return;
+                }
+                
+                // Credit card validation
+                if (paymentMethod.value === 'credit_card') {
+                    const cardType = document.querySelector('input[name="credit_card_type"]:checked');
+                    const cardName = document.getElementById('card_name').value;
+                    const cardNumber = document.getElementById('card_number').value;
+                    const expiryDate = document.getElementById('expiry_date').value;
+                    
+                    if (!cardType || !cardName || !cardNumber || !expiryDate) {
+                        alert('Please complete all credit card details.');
+                        return;
+                    }
+                }
+                
+                alert('Thank you for your membership application! You will be contacted regarding payment processing and membership confirmation.');
+            });
+        });
+    </script>
+</body>
+</html>
